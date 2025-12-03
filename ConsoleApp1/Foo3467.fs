@@ -1,0 +1,8 @@
+namespace ConsoleApp1
+
+[<RequireQualifiedAccess>]
+type Foo3467 = Foo of Foo3466 | Bar
+
+[<RequireQualifiedAccess>]
+module Foo3467 =
+    let foo: Foo3467 = Foo3467.Foo Foo3466.foo
