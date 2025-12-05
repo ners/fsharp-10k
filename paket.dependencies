@@ -1,0 +1,7 @@
+source https://api.nuget.org/v3/index.json
+framework: net8.0
+storage: none
+
+nuget FSharp.Core ~> 8.0 content: none
+nuget FSharp.Data ~> 6
+nuget FsToolkit.ErrorHandling ~> 5
